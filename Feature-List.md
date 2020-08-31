@@ -24,7 +24,8 @@
 
 
 ## Database Model:
-* The database model for this project is pretty simple/straightforward, most of the heavy lifting is done by the third-party api
+* The database model for this project is pretty simple/straightforward
+  *  Most of the heavy lifting is done by the third-party api
 * Coming Soon
 
 
