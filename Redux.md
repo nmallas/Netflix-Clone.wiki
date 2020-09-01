@@ -1,0 +1,5 @@
+Redux is used throughout the project to manage application state. 
+
+Current sample state: 
+
+`{ authentication: { id: 1} }`
