@@ -7,4 +7,4 @@ This project is currently hosted on Heroku!
 # Netflix Wiki
 
 * [Feature List](https://github.com/nmallas/Netflix-Clone/wiki/Feature-List)
-* [Database Scehma](https://github.com/nmallas/Netflix-Clone/wiki/Feature-List)
+* [Database Schema](https://github.com/nmallas/Netflix-Clone/wiki/Database-Schema)
