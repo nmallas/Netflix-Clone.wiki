@@ -45,3 +45,4 @@
 | Get            | /users/:id/profiles      |  View a list of profiles |
 | Post           | /users/:id/profiles/:pId |  Create a new profile|
 | Delete         | /users/:id/profiles/:pId |  Delete a profile |
+| Post           | /profiles/:pId/watchlist |  Create a watchlist|
