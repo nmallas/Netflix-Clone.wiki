@@ -9,5 +9,5 @@ This project is currently hosted on Heroku!
 * [Feature List](https://github.com/nmallas/Netflix-Clone/wiki/Feature-List)
 * [Database Schema](https://github.com/nmallas/Netflix-Clone/wiki/Database-Schema)
 * [Redux Sample State](https://github.com/nmallas/Netflix-Clone/wiki/Redux)
-* [Front-End Routes](https://github.com/nmallas/Netflix-Clone/wiki/Front-end Routes)
+* [Front-End Routes](https://github.com/nmallas/Netflix-Clone/wiki/Front-End-Routes)
 
