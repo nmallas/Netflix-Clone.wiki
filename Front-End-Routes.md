@@ -1,1 +1,9 @@
-/home home page
+* App
+  *   MainContent
+        *  Home
+            * Header
+            * FeatureImage
+            * ContentRows
+         * Login
+         * SignUp
+   
