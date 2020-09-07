@@ -1,3 +1,3 @@
-Link to database Schema: [https://drawsql.app/app-academy-6/diagrams/nickflix#](https://drawsql.app/app-academy-6/diagrams/nickflix#)
+# Database Schema
 
-I will change this link to an embedded image when I make my next pull request
+![database schema](https://github.com/nmallas/Netflix-Clone/blob/master/client/src/images/Database-Schema.png)
