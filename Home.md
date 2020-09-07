@@ -10,4 +10,5 @@ This project is currently hosted on Heroku!
 * [Database Schema](https://github.com/nmallas/Netflix-Clone/wiki/Database-Schema)
 * [Redux Sample State](https://github.com/nmallas/Netflix-Clone/wiki/Redux)
 * [Front-End Routes](https://github.com/nmallas/Netflix-Clone/wiki/Front-End-Routes)
+* [Movie & TV Data Attribution](https://github.com/nmallas/Netflix-Clone/wiki/Movie-&-TV-Data-Attribution)
 
