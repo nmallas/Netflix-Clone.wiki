@@ -28,5 +28,5 @@ userId: 1,
 watchListId: 51,
 createdAt: "2020-09-10T02:13:46.434Z",
 updatedAt: "2020-09-10T02:13:46.434Z"
-}]},
+}]}, watchlist: {id: 47}
 }`
