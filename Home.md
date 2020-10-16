@@ -1,4 +1,4 @@
-Welcome to the Netflix-Clone wiki!
+Welcome to the NickFlix wiki!
 
 This is a full-stack web application built using React + Redux (front-end) & Sequelize + Express + PostgreSQL (back-end) 
 
